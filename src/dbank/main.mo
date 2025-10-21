@@ -9,7 +9,6 @@ actor DBank {
   //startTime:= Time.now();
   let id = 2300023;
 
-
   public func topUp(amount: Float) {
     currentValue += amount;
     Debug.print(debug_show(currentValue))
@@ -29,7 +28,6 @@ actor DBank {
   return currentValue
  };
 
-  
   public func compound() {
     let currentTime = Time.now();
     let timeElapsedNs = currentTime - startTime;
